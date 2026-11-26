@@ -1,0 +1,8 @@
+{
+  "name": "Smart House Valuator",
+  "description": "Residential real-estate valuation, property specification studio, Kaggle test.csv data analyzer, and Ames housing market analytics platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

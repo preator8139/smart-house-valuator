@@ -1,0 +1,18 @@
+{
+  "algorithm": "Gradient Boosting Regressor",
+  "features": [
+    "OverallQual",
+    "GrLivArea",
+    "GarageCars",
+    "TotalBsmtSF",
+    "Neighborhood"
+  ],
+  "pca_variance_retained": 0.95,
+  "validation_split": 0.2,
+  "random_state": 42,
+  "validation_mae": 18948.1370439228,
+  "validation_rmse": 29690.704751604422,
+  "validation_r2": 0.8850716482147863,
+  "training_rows": 1460,
+  "validation_rows": 292
+}
